@@ -1,6 +1,6 @@
 # EXP 1 B :  ANALYSIS OF DFT WITH AUDIO SIGNAL
 
-# AIM: 
+# AIM : 
 
   To analyze audio signal by removing unwanted frequency. 
 
